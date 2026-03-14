@@ -1,0 +1,17 @@
+class carpimtablosu:
+    def __init__(self,say1):
+        self.say1 = say1
+      
+
+        def yazdir(self):
+            a = 10
+          for i in range(self.say1):
+           print(f"{self.say1} x {a} ={self.sayi *a}")
+            a = a - 1
+
+
+
+ c = carpimtablosu("9")
+c.yazdir()
+                
+------------------------
